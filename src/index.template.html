@@ -180,6 +180,23 @@ dialog { color:var(--text);background:var(--surface); }
     @media (max-width: 680px), (pointer: coarse) {
       [data-bk-actions] { column-gap: 8px; }
     }
+    @media (max-width: 380px) {
+      header .brand-name {
+        display: block;
+        white-space: normal;
+        text-wrap: balance;
+        overflow-wrap: anywhere;
+        font-size: 14px;
+        line-height: 1.2;
+      }
+      header .brand-name > #brandName {
+        display: inline-block;
+        max-width: 100%;
+        vertical-align: middle;
+        white-space: normal;
+        overflow: visible;
+      }
+    }
   </style>
 </head>
 <body>
