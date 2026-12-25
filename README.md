@@ -207,7 +207,7 @@ dist/index.self-extract.html  Generated self-extracting standalone app
 
 ## Release status
 
-**The current source targets v1.2.1.** It fixes empty-draft recovery and exported-lesson progress/save handling. PNG-only sheets continue to use schema v1, and WebP-containing sheets use schema v2. Download published builds from the latest GitHub Release; an open PR's changes are not included there until that version is released. Physical Android/iPhone, real screen-reader, real 200% zoom and OS file-handoff checks remain unverified until performed on real hardware. See [the release checklist](docs/RELEASE_CHECKLIST.md) for the exact verification boundary.
+**The current source targets v1.2.2.** The app and exported lessons now include their license offline. The earlier fixes for empty drafts and lesson progress are retained. PNG-only sheets continue to use schema v1, and WebP-containing sheets use schema v2. Download published builds from the latest GitHub Release; an open PR's changes are not included there until that version is released. Physical Android/iPhone, real screen-reader, real 200% zoom and OS file-handoff checks remain unverified until performed on real hardware. See [the release checklist](docs/RELEASE_CHECKLIST.md) for the exact verification boundary.
 
 ## Contributing
 
@@ -218,3 +218,7 @@ Bug reports and feature proposals are welcome through GitHub Issues. See [CONTRI
 Copyright © 2026 ttomohisa
 
 Licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party notices.
+
+## Version and licensing
+
+In Help, open **About this app** for the version, UTC build time, full app license and source address. This works even in a saved HTML file with no connection. **Copy version info** copies only public build details. Input and filenames stay out of the clipboard. The exported HTML includes the license for the viewer code. The original rights holders retain their rights in the supplied content.

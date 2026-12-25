@@ -1,9 +1,15 @@
-# Reveal Sheet QA matrix — v1.2.1 candidate
+# Reveal Sheet QA matrix — v1.2.2 candidate
 
-The current PR is [#22](https://github.com/ttomohisa/htmlapps-reveal-sheet/pull/22).
-The current published release remains **v1.2.0** until the PR is merged and
-the main-branch release workflow completes. This page keeps earlier
-v0.9.0 measurements below as **historical evidence**, not as current totals.
+Verify both standalone builds with this candidate's unit and Chromium suites.
+Open About this app in Japanese and English in a saved file. Check the version,
+license, link to source and clipboard fallback. Reopen an exported lesson
+offline and verify its viewer license separately from the learner's content.
+Physical devices remain unverified. See the [release checklist](RELEASE_CHECKLIST.md).
+
+## Historical results for PR #22
+
+The following table describes the previous candidate. Its results apply only
+to the cited revision.
 
 ## v1.2.1 automated verification
 

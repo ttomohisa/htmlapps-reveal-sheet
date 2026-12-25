@@ -8,6 +8,12 @@
 - Placed desktop editing and study controls beside the image. Added first-cover guidance, keyboard placement and adjustment, a study shortcut when questions are ready, and page selection in free study on phones.
 - Simplified the save screen, with page names under file details and an explanation of when study HTML becomes available.
 
+## 1.2.2 - 2026-12-25
+
+- Place the version and app license in the desktop footer. Make version details, source and the license available offline in Help on phones and desktops.
+- Add a version-only copy action with a manual fallback when clipboard access is denied.
+- Include the viewer license in exported HTML, separately from the user’s content.
+
 ## 1.2.1 - 2026-11-23
 
 - Fixed incomplete release ZIP contents: bundled README screenshots and linked QA/contributing documents, with a ZIP-entry and relative-link check.

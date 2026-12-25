@@ -598,11 +598,11 @@ Browser Kitty本体への登録、紹介ページ、公開URL、サイト更新�
 
 ## Informational footer on smartphones
 
-Hide only the main informational footer using the existing smartphone layout query `(max-width:767px)`. Preserve functional navigation, desktop footer, existing local-processing wording and Help content. No build information is added.
+Hide the informational footer at 820px and below. Keep functional navigation and Help accessible at all widths.
 
 ## Header visibility
 
-When the header is shown, keep its version visible on narrow smartphones without overlapping the app name or language/Help controls. Verify Japanese and English at 320px, 360px, 390px and desktop widths.
+When the header is shown, avoid overlap between the name, language and Help controls. Verify Japanese and English at 320px, 360px, 390px and desktop widths.
 
 ## 付記：v1.1.0 スマートフォン編集UI（2026-10-28）
 
@@ -669,3 +669,12 @@ When the header is shown, keep its version visible on narrow smartphones without
 - スマホの学習画面では画像を横幅いっぱいに表示し、問題一覧やまとめてめくる操作を「問題と操作」に収める。自由学習中は同じ覆いを押すたびに開閉する。
 - 一問ずつ学習では、スマホ上で現在の一問に属する覆いをまとめて拡大し、番号を表示する。答えをめくっても位置や手動の倍率を維持する。次の問題へ進むとその問題を表示し、自由学習や編集に戻ると元の表示位置に戻す。書き出した学習用HTMLでも同様に操作できる。
 - PCで学習用HTMLを開くと画像の横に操作欄を表示し、問題が多くても画像を表示したまま操作欄をスクロールできる。
+
+## Offline application information
+
+- Keep the app title, language switch and Help in the header. Use the desktop footer for the version, the app license and the configured GitHub link. At 820 CSS pixels or less hide the informational footer, preserving controls and operational notices.
+- Finish Help with a collapsed **アプリ情報 / About this app** section. Show the same release version, a UTC build timestamp and the original license. Keep the source address readable offline. A repository link opens only at the user's request.
+- Copy only the public app name, version, build time, variant and source revision when available. If clipboard access fails, offer the same text for manual copying. Never read the clipboard or include file paths or user input in this operation.
+- Test both languages with a keyboard, a narrow viewport and a clean offline browser. Verify the last line of the license is reachable, Escape closes Help and keyboard focus returns to the trigger.
+- Keep `src/app-info.json` aligned with `LICENSE`, the repository configuration and the actual distributed components. The builder reads these files locally through `scripts/expand-app-info.ps1`. Review the original attribution, license, notice, applicable source and distribution terms before changing a component or its recorded digest. Bundled text hashes use UTF-8 without BOM, trimmed and with LF line endings.
+- Keep the viewer license and credits in recipient HTML. Check the exported file in another offline browser context. Do not apply the software license to the user’s content.
