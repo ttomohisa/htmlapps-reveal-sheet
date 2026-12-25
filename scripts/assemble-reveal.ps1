@@ -49,7 +49,10 @@ function Expand-RevealTemplate {
   }
   $playerHash = ($playerHashBytes | ForEach-Object { $_.ToString("x2") }) -join ""
   $playerCspHash = "sha256-" + [Convert]::ToBase64String($playerHashBytes)
+  $playerLicense = [IO.File]::ReadAllText((Join-Path $Root "LICENSE"), [Text.Encoding]::UTF8).Trim()
+  if (!$playerLicense) { throw "Missing player license" }
   $playerMarkers = @{
+    "<!--REVEAL:PLAYER_LICENSE-->" = [Net.WebUtility]::HtmlEncode($playerLicense)
     "/* REVEAL:PLAYER_RUNTIME */" = $playerRuntime
     "/* REVEAL:PLAYER_SHARED_CSS */" = $css
     "__REVEAL_PLAYER_RUNTIME_SHA256__" = $playerHash

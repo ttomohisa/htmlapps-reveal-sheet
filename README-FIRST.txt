@@ -1,4 +1,4 @@
-Reveal Sheet v1.2.1 - repository guide / リポジトリ案内
+Reveal Sheet v1.2.2 - repository guide / リポジトリ案内
 
 This repository contains source code, tests, and release preparation scripts.
 The built single-HTML files are generated, not tracked at repository root.

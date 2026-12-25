@@ -328,6 +328,9 @@ html,.lesson-body{max-width:100%;overflow-x:hidden}
   .single-lesson-page .lesson-study { grid-row:1/3; }
   .lesson-study .lesson-guided-secondary { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+html[lang^="ja"] .lesson-license [lang="en"],html[lang^="en"] .lesson-license [lang="ja"]{display:none}
+.lesson-license summary{cursor:pointer;padding-block:12px;font-weight:600}
+.lesson-license pre{font:inherit;font-size:13px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
 </style>
 </head>
 <body class="lesson-body">
@@ -419,7 +422,13 @@ html,.lesson-body{max-width:100%;overflow-x:hidden}
   <div class="lesson-sheet-header"><h2 id="lessonSheetTitle"></h2><button id="lessonSheetClose" class="lesson-icon-button" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <div id="lessonSheetBody" class="lesson-sheet-body"></div>
 </dialog>
-<dialog id="lessonHelpDialog" class="lesson-dialog" aria-labelledby="lessonHelpTitle"><div class="lesson-dialog-body"><h2 id="lessonHelpTitle"></h2><p id="lessonHelpBody"></p><div class="lesson-dialog-actions"><button class="button" id="lessonHelpClose" type="button"></button></div></div></dialog>
+<dialog id="lessonHelpDialog" class="lesson-dialog" aria-labelledby="lessonHelpTitle"><div class="lesson-dialog-body"><h2 id="lessonHelpTitle"></h2><p id="lessonHelpBody"></p>
+  <details class="lesson-license">
+    <summary><span lang="ja">閲覧用プログラムのライセンス</span><span lang="en">Player license</span></summary>
+    <p lang="ja">以下の許諾は閲覧用のコードに適用されます。教材の画像や文章の権利はそれぞれの権利者に帰属します。</p>
+    <p lang="en">This license covers the player code. Images and lesson content belong to their respective owners.</p>
+    <pre><!--REVEAL:PLAYER_LICENSE--></pre>
+  </details><div class="lesson-dialog-actions"><button class="button" id="lessonHelpClose" type="button"></button></div></div></dialog>
 <dialog id="lessonConfirmDialog" class="lesson-dialog" aria-labelledby="lessonConfirmTitle" aria-describedby="lessonConfirmMessage"><div class="lesson-dialog-body"><h2 id="lessonConfirmTitle"></h2><p id="lessonConfirmMessage"></p><div class="lesson-dialog-actions"><button class="button" id="lessonConfirmCancel" type="button"></button><button class="button primary" id="lessonConfirmOk" type="button"></button></div></div></dialog>
 <script id="reveal-sheet-data" type="application/json">__REVEAL_LESSON_JSON__</script>
 <script>/* REVEAL:PLAYER_RUNTIME */</script>

@@ -19,7 +19,7 @@ For a PNG-only sheet, schema version 1 uses this envelope:
 {
   "format": "reveal-sheet",
   "schemaVersion": 1,
-  "appVersion": "1.2.1",
+  "appVersion": "1.2.2",
   "kind": "editable",
   "document": {}
 }

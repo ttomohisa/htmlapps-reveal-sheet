@@ -17,7 +17,9 @@ for (const target of targets) {
     html = zlib.gunzipSync(Buffer.from(payload.trim(), 'base64')).toString('utf8');
   }
   const css = html.match(/<style[^>]*>([\s\S]*?)<\/style>/)[1];
-  assert.doesNotMatch(css, /\.version-badge\s*\{[^}]*display\s*:\s*none/, target + ': version is not hidden on narrow screens');
-  assert.match(css, /\.version-badge\s*\{[^}]*flex\s*:\s*0 0 auto/, target + ': version does not shrink behind the title');
+  assert.doesNotMatch(html.match(/<header\b[\s\S]*?<\/header>/)[0], /version-badge|versionBadge/, target);
+  const token = target.startsWith('src/') ? '<!--BK:VERSION-->' : config.version;
+  assert.ok(html.match(/<footer\b[\s\S]*?<\/footer>/)[0].includes(token), target);
+  assert.ok(html.match(/<dialog\b[^>]*data-bk-panel="help"[\s\S]*?<\/dialog>/)[0].includes(token), target);
   console.log('PASS header UI: ' + target);
 }

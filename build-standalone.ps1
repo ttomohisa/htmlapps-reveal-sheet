@@ -352,6 +352,7 @@ $manifest = [ordered]@{
 
 Write-Step "Generating standalone HTML"
 $template = [System.IO.File]::ReadAllText($TemplatePath, [System.Text.Encoding]::UTF8)
+$template = & (Join-Path $Root 'scripts/expand-app-info.ps1') -Template $template -Timestamp $manifest.generatedAtUtc
 . (Join-Path $Root "scripts/assemble-reveal.ps1")
 $template = Expand-RevealTemplate -Template $template -Root $Root
 $assetBundleJson = ConvertTo-SafeJson $assetBundle 50

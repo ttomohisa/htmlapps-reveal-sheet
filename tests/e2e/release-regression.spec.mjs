@@ -5,7 +5,9 @@ import {openApp} from '../helpers/app.mjs';
 const currentAppVersion=JSON.parse(readFileSync('app.config.json','utf8')).version;
 
 test('T19: old editable JSON can be edited, exported as v1 lesson HTML and safely re-imported',async({page},testInfo)=>{
- await openApp(page);await expect(page.locator('#versionBadge')).toHaveText(`v${currentAppVersion}`);
+ await openApp(page);await expect(page.locator('header .version-badge, #versionBadge')).toHaveCount(0);
+ await expect(page.locator('[data-bk-footer]')).toContainText('v'+currentAppVersion);
+ await expect(page.locator('[data-bk-about] [data-bk-info]')).toHaveAttribute('data-version',currentAppVersion);
  const oldPath=resolve('tests/fixtures/sheets/v0.3.0.reveal.json');
  await page.locator('#sheetInput').setInputFiles(oldPath);
  await expect(page.locator('#pageList .page-item')).toHaveCount(1);
