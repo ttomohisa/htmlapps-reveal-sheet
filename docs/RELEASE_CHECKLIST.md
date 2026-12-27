@@ -1,13 +1,13 @@
-# Reveal Sheet v1.2.2 release checklist
+# Reveal Sheet v1.2.3 release checklist
 
 This candidate targets `main`. Use CI on the final revision to verify this
 version. Earlier runs in `docs/QA_MATRIX.md` describe the previous release.
 
 ## Candidate identity
 
-- App/package/lock version: `1.2.2` (must match in all three files)
+- App/package/lock version: `1.2.3` (must match in all three files)
 - Editable JSON and exported lesson HTML: PNG-only data uses schema v1;
-  any saved WebP image requires schema v2. Both are accepted by v1.2.2.
+  any saved WebP image requires schema v2. Both are accepted by v1.2.3.
 - Distribution: readable single HTML, self-extracting single HTML, versioned ZIP,
   and `SHA256SUMS.txt`.
 
@@ -21,7 +21,7 @@ version. Earlier runs in `docs/QA_MATRIX.md` describe the previous release.
 - [ ] Repeat all applicable checks on the **final PR head** (including these document changes)
 - [ ] Verify the final release artifacts' names, SHA-256 checksums and contents
   after publication
-- [ ] Confirm the merged `main` release workflow created tag `v1.2.2` and GitHub Release;
+- [ ] Confirm the merged `main` release workflow created tag `v1.2.3` and GitHub Release;
   neither is created on the PR branch
 
 ## User-facing content and documentation
@@ -29,8 +29,8 @@ version. Earlier runs in `docs/QA_MATRIX.md` describe the previous release.
 - [x] Current functionality, file limits, WebP and schema-v1/v2 behavior
   are described in `README.md`, `README.ja.md`, `SECURITY.md` and
   `docs/SAVE_FORMAT.md`
-- [x] Current release notes in `docs/releases/v1.2.2.md` are bilingual
-- [x] Historical v1.0.0/v0.9.0 records are distinguished from v1.2.2 results
+- [x] Current release notes in `docs/releases/v1.2.3.md` are bilingual
+- [x] Historical v1.0.0/v0.9.0 records are distinguished from v1.2.3 results
 - [ ] Visually review the final PC/mobile screenshots in both languages
   at the production and PR URLs
 - [ ] Review downloaded HTML/ZIP documents and notices after release publication
