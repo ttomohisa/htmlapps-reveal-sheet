@@ -481,7 +481,7 @@ body:not(.has-pages) { padding-bottom:0; }
           <button class="button mobile-history-button" id="mobileUndoButton" type="button" disabled data-i18n-aria-label="undo" data-i18n-title="undo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5-5 5 5 5M5 10h9a5 5 0 0 1 0 10"/></svg></button>
           <button class="button mobile-history-button" id="mobileRedoButton" type="button" disabled data-i18n-aria-label="redo" data-i18n-title="redo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 5 5-5 5M19 10h-9a5 5 0 0 0 0 10"/></svg></button>
         </div>
-        <aside class="page-panel"><h3 data-i18n="pages"></h3><div id="pageList" class="page-list" aria-label="Pages" data-i18n-aria-label="pages"></div></aside>
+        <div role="group" class="page-panel" aria-labelledby="pagesGroupTitle"><h3 data-i18n="pages" id="pagesGroupTitle"></h3><div id="pageList" class="page-list" aria-label="Pages" data-i18n-aria-label="pages"></div></div>
         <div class="preview-column">
           <div class="preview-surface" id="dropZone">
             <p class="preview-wait" id="previewWait" hidden></p>

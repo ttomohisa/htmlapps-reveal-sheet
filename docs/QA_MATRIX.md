@@ -1,4 +1,4 @@
-# Reveal Sheet QA matrix — v1.2.2 candidate
+# Reveal Sheet QA matrix — v1.2.3 candidate
 
 Verify both standalone builds with this candidate's unit and Chromium suites.
 Open About this app in Japanese and English in a saved file. Check the version,
