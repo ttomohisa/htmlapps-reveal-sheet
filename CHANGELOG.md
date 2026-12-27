@@ -1,3 +1,9 @@
+
+
+## 1.2.3 - 2026-12-27
+
+- The page list now has a name for assistive technology.
+
 ## Unreleased
 
 - Hid the header during mobile study and moved its controls into Study tools in the app and exported lessons.

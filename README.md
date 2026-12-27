@@ -222,3 +222,7 @@ Licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PA
 ## Version and licensing
 
 In Help, open **About this app** for the version, UTC build time, full app license and source address. This works even in a saved HTML file with no connection. **Copy version info** copies only public build details. Input and filenames stay out of the clipboard. The exported HTML includes the license for the viewer code. The original rights holders retain their rights in the supplied content.
+
+## v1.2.3
+
+The page list now has a name for assistive technology.
